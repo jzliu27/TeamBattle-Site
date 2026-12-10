@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Team BATTLE has moved</title>
+<script>
+  var path = location.pathname.replace(/^\/TeamBattle-Site/, "") || "/";
+  location.replace("https://phagebattle.github.io" + path + location.search + location.hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://phagebattle.github.io/"></noscript>
+</head>
+<body>
+<p>Team BATTLE has moved to <a href="https://phagebattle.github.io/">phagebattle.github.io</a>.</p>
+</body>
+</html>
