@@ -1,2 +1,2 @@
 # TeamBattle-Site
-Battle Research Team Clone Site
+Battle Research Team Clone Site Redirect
